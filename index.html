@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Task Dashboard</title>
+    <meta
+      name="description"
+      content="A lightweight business command center for managing tasks across Freedom Clean, Studio AI Creator, and AXIOMA."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "Segoe UI", "Arial", "sans-serif"],
+            },
+            colors: {
+              ink: "#172033",
+              mist: "#f4f7fb",
+              line: "#dde5ef",
+              freedom: "#10b981",
+              studio: "#8b5cf6",
+              axioma: "#1d4ed8",
+            },
+            boxShadow: {
+              soft: "0 18px 45px rgba(15, 23, 42, 0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  </head>
+  <body class="bg-mist text-ink antialiased">
+    <div id="root"></div>
+    <script src="./src/app.js"></script>
+  </body>
+</html>
