@@ -22,10 +22,10 @@ Reminder notifications only work while the dashboard is open in the browser.
 
 1. Create a GitHub repository for this folder.
 2. Upload or push these files:
-   - `index.html`
-   - `src/app.js`
-   - `README.md`
-   - `vercel.json`
+   - index.html
+   - README.md
+   - vercel.json
+   - src/app.js
 3. Go to [Vercel](https://vercel.com) and sign in.
 4. Click **Add New Project**.
 5. Import the GitHub repository.
